@@ -23,8 +23,14 @@ Here are some ideas to get you started:
 - 🔭 I’m currently studying at an University in Vietnam
 - ✨ My major is Software Developer
 - 🌱 I’m currently learning to become a Frontend Developer and further more is a Fullstack Developer
-- 📫 How to reach me: tranmanhcuong16102001@gmail.com
+- 📫 How to reach me: stevetranqn2001@gmail.com
 
+<a href="https://certdirectory.io/profile/steve-tran?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/steve-tran.svg?style=card&theme=dark">
+    <img alt="Cuong Tran Manh on CertDirectory" src="https://certdirectory.io/badge/steve-tran.svg?style=card">
+  </picture>
+</a>
 ---
 
 <h2 align="center"> 🧰 Toolbox 🛠 </h2>
