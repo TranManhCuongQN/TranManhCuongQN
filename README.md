@@ -31,7 +31,6 @@ Here are some ideas to get you started:
     <img alt="Cuong Tran Manh on CertDirectory" src="https://certdirectory.io/badge/steve-tran.svg?style=card">
   </picture>
 </a>
----
 
 <h2 align="center"> 🧰 Toolbox 🛠 </h2>
 <br>
